@@ -1,0 +1,6 @@
+**/.DS_Store
+/src/env
+/src/python_sql_lineage.egg-info
+**/*.pyc
+**/__pycache__
+/src/edge_output_cli
